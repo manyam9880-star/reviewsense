@@ -1,0 +1,207 @@
+{
+  "created_at": "2026-12-03T12:53:01+00:00",
+  "positive_class": "FAKE",
+  "decision_threshold": 0.5,
+  "best_model": "LSTM",
+  "selection_criterion": "Highest validation F1-score (tie-break: validation ROC-AUC, then lower validation loss)",
+  "hyperparameters": {
+    "embedding_dim": 64,
+    "rnn_units": 64,
+    "dense_units": 32,
+    "dropout_rate": 0.3,
+    "learning_rate": 0.001,
+    "optimizer": "Adam (clipnorm=1.0)",
+    "loss": "binary_crossentropy",
+    "batch_size": 128,
+    "max_epochs": 10,
+    "early_stopping": "val_loss, patience=2, restore best weights",
+    "checkpoint": "best val_loss",
+    "vocab_size": 20000,
+    "max_sequence_length": 300
+  },
+  "dataset": {
+    "raw_records": 44898,
+    "records_used": 38886,
+    "train_records": 27997,
+    "validation_records": 3111,
+    "test_records": 7778
+  },
+  "models": {
+    "RNN": {
+      "model_file": "models/rnn_model.keras",
+      "test": {
+        "accuracy": 0.9661866803805605,
+        "precision": 0.9522770657212981,
+        "recall": 0.9754189944134078,
+        "f1_score": 0.9637091210155927,
+        "roc_auc": 0.9910031645822299,
+        "pr_auc": 0.9909067088334987,
+        "true_negatives": 4023,
+        "false_positives": 175,
+        "false_negatives": 88,
+        "true_positives": 3492,
+        "confusion_matrix": [
+          [
+            4023,
+            175
+          ],
+          [
+            88,
+            3492
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.9717132754741241,
+        "precision": 0.9628099173553719,
+        "recall": 0.9762569832402235,
+        "f1_score": 0.9694868238557559,
+        "roc_auc": 0.9923009672557155,
+        "pr_auc": 0.9921796384507166,
+        "loss": 0.10179493576288223
+      },
+      "training": {
+        "epochs_trained": 5,
+        "best_epoch": 3,
+        "training_time_sec": 48.2,
+        "batch_size": 128,
+        "total_params": 1290369,
+        "device": "GPU",
+        "best_epoch_train_accuracy": 0.9813194274902344,
+        "best_epoch_val_accuracy": 0.9717133045196533
+      }
+    },
+    "LSTM": {
+      "model_file": "models/lstm_model.keras",
+      "test": {
+        "accuracy": 0.98032913345333,
+        "precision": 0.9863752483678683,
+        "recall": 0.9706703910614525,
+        "f1_score": 0.9784598057158946,
+        "roc_auc": 0.9965354611533558,
+        "pr_auc": 0.9966648338396509,
+        "true_negatives": 4150,
+        "false_positives": 48,
+        "false_negatives": 105,
+        "true_positives": 3475,
+        "confusion_matrix": [
+          [
+            4150,
+            48
+          ],
+          [
+            105,
+            3475
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.9816779170684667,
+        "precision": 0.9893238434163701,
+        "recall": 0.9706703910614525,
+        "f1_score": 0.9799083538949594,
+        "roc_auc": 0.9968822889389468,
+        "pr_auc": 0.9967219988921118,
+        "loss": 0.06748908758163452
+      },
+      "training": {
+        "epochs_trained": 4,
+        "best_epoch": 2,
+        "training_time_sec": 26.5,
+        "batch_size": 128,
+        "total_params": 1315137,
+        "device": "GPU",
+        "best_epoch_train_accuracy": 0.986605703830719,
+        "best_epoch_val_accuracy": 0.9816778898239136
+      }
+    },
+    "GRU": {
+      "model_file": "models/gru_model.keras",
+      "test": {
+        "accuracy": 0.9723579326304963,
+        "precision": 0.9672313246320466,
+        "recall": 0.9729050279329609,
+        "f1_score": 0.9700598802395209,
+        "roc_auc": 0.9945790227322935,
+        "pr_auc": 0.9942210526713728,
+        "true_negatives": 4080,
+        "false_positives": 118,
+        "false_negatives": 97,
+        "true_positives": 3483,
+        "confusion_matrix": [
+          [
+            4080,
+            118
+          ],
+          [
+            97,
+            3483
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.9762134361941498,
+        "precision": 0.9754901960784313,
+        "recall": 0.9727653631284916,
+        "f1_score": 0.9741258741258741,
+        "roc_auc": 0.9958953187751421,
+        "pr_auc": 0.9954336429687397,
+        "loss": 0.07613372057676315
+      },
+      "training": {
+        "epochs_trained": 3,
+        "best_epoch": 1,
+        "training_time_sec": 14.9,
+        "batch_size": 128,
+        "total_params": 1307073,
+        "device": "GPU",
+        "best_epoch_train_accuracy": 0.9212415814399719,
+        "best_epoch_val_accuracy": 0.9762134552001953
+      }
+    },
+    "BiRNN": {
+      "model_file": "models/birnn_model.keras",
+      "test": {
+        "accuracy": 0.9678580611982515,
+        "precision": 0.9671717171717171,
+        "recall": 0.9628491620111732,
+        "f1_score": 0.9650055991041433,
+        "roc_auc": 0.9917182563657608,
+        "pr_auc": 0.9914795106887417,
+        "true_negatives": 4081,
+        "false_positives": 117,
+        "false_negatives": 133,
+        "true_positives": 3447,
+        "confusion_matrix": [
+          [
+            4081,
+            117
+          ],
+          [
+            133,
+            3447
+          ]
+        ]
+      },
+      "validation": {
+        "accuracy": 0.9733204757312761,
+        "precision": 0.9746657283603096,
+        "recall": 0.9671787709497207,
+        "f1_score": 0.9709078163336838,
+        "roc_auc": 0.9927539004661594,
+        "pr_auc": 0.9928065782522697,
+        "loss": 0.09109035134315491
+      },
+      "training": {
+        "epochs_trained": 3,
+        "best_epoch": 1,
+        "training_time_sec": 42.3,
+        "batch_size": 128,
+        "total_params": 1300673,
+        "device": "GPU",
+        "best_epoch_train_accuracy": 0.9087759256362915,
+        "best_epoch_val_accuracy": 0.973320484161377
+      }
+    }
+  }
+}

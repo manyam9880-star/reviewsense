@@ -1,0 +1,8 @@
+# Streamlit Community Cloud (Linux). CPU-only TensorFlow: same version used to train the models.
+tensorflow-cpu==2.21.0
+keras>=3.13.2
+streamlit>=1.50
+plotly>=5.19
+pandas>=2.0
+numpy
+nltk

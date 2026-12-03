@@ -1,0 +1,64 @@
+{
+  "dataset": "ISOT Fake News Dataset (University of Victoria)",
+  "source": "https://onlineacademiccommunity.uvic.ca/isot/2022/11/27/fake-news-detection-datasets/",
+  "raw_class_counts": {
+    "REAL": 21417,
+    "FAKE": 23481
+  },
+  "missing_values": {
+    "title": 0,
+    "text": 0,
+    "subject": 0,
+    "date": 0
+  },
+  "duplicates": {
+    "fully_duplicated_rows": 209,
+    "duplicated_title_and_text": 5793,
+    "duplicated_text_only": 6252
+  },
+  "cleaning_log": {
+    "raw_records": 44898,
+    "removed_empty_title_and_text": 0,
+    "removed_conflicting_label_rows": 0,
+    "removed_duplicate_title_and_text": 5795,
+    "removed_duplicate_content": 0,
+    "records_after_cleaning": 39103
+  },
+  "preprocessing_log": {
+    "records_before": 39103,
+    "removed_empty_after_cleaning": 5,
+    "removed_conflicting_after_cleaning": 0,
+    "removed_duplicates_after_cleaning": 212,
+    "final_records": 38886
+  },
+  "final_class_counts": {
+    "REAL": 20986,
+    "FAKE": 17900
+  },
+  "split": [
+    {
+      "split": "Training",
+      "records": 27997,
+      "real": 15109,
+      "fake": 12888,
+      "share_of_data_%": 72.0,
+      "fake_%": 46.03
+    },
+    {
+      "split": "Validation",
+      "records": 3111,
+      "real": 1679,
+      "fake": 1432,
+      "share_of_data_%": 8.0,
+      "fake_%": 46.03
+    },
+    {
+      "split": "Test",
+      "records": 7778,
+      "real": 4198,
+      "fake": 3580,
+      "share_of_data_%": 20.0,
+      "fake_%": 46.03
+    }
+  ]
+}

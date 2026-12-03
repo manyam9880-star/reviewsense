@@ -1,0 +1,62 @@
+{
+  "best_model": "LSTM",
+  "model_file": "models/lstm_model.keras",
+  "selection_criterion": "Highest validation F1-score (tie-break: validation ROC-AUC, then lower validation loss)",
+  "selection_metric_value": 0.9799083538949594,
+  "test_metrics": {
+    "accuracy": 0.98032913345333,
+    "precision": 0.9863752483678683,
+    "recall": 0.9706703910614525,
+    "f1_score": 0.9784598057158946,
+    "roc_auc": 0.9965354611533558,
+    "pr_auc": 0.9966648338396509
+  },
+  "validation_metrics": {
+    "accuracy": 0.9816779170684667,
+    "precision": 0.9893238434163701,
+    "recall": 0.9706703910614525,
+    "f1_score": 0.9799083538949594,
+    "roc_auc": 0.9968822889389468,
+    "pr_auc": 0.9967219988921118,
+    "loss": 0.06748908758163452
+  },
+  "highest_test_f1_model": "LSTM",
+  "ranking": [
+    {
+      "rank": 1,
+      "model": "LSTM",
+      "val_f1": 0.9799083538949594,
+      "test_f1": 0.9784598057158946
+    },
+    {
+      "rank": 2,
+      "model": "GRU",
+      "val_f1": 0.9741258741258741,
+      "test_f1": 0.9700598802395209
+    },
+    {
+      "rank": 3,
+      "model": "BiRNN",
+      "val_f1": 0.9709078163336838,
+      "test_f1": 0.9650055991041433
+    },
+    {
+      "rank": 4,
+      "model": "RNN",
+      "val_f1": 0.9694868238557559,
+      "test_f1": 0.9637091210155927
+    }
+  ],
+  "available_models": {
+    "RNN": "models/rnn_model.keras",
+    "LSTM": "models/lstm_model.keras",
+    "GRU": "models/gru_model.keras",
+    "BiRNN": "models/birnn_model.keras"
+  },
+  "label_map": {
+    "0": "REAL",
+    "1": "FAKE"
+  },
+  "decision_threshold": 0.5,
+  "created_at": "2026-12-03T12:52:59+00:00"
+}
