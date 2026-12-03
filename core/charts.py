@@ -30,9 +30,9 @@ def style(fig: go.Figure, height: int = 360, legend: bool = True) -> go.Figure:
         hoverlabel=dict(bgcolor="#141c44", bordercolor="#6d5dfc", font=dict(family=FONT_FAMILY, color="#ffffff")),
         bargap=0.25,
     )
-    fig.update_xaxes(gridcolor=GRID_COLOR, zerolinecolor=GRID_COLOR, linecolor=GRID_COLOR,
+    fig.update_xaxes(automargin=True, gridcolor=GRID_COLOR, zerolinecolor=GRID_COLOR, linecolor=GRID_COLOR,
                      tickfont=dict(color=MUTED_COLOR))
-    fig.update_yaxes(gridcolor=GRID_COLOR, zerolinecolor=GRID_COLOR, linecolor=GRID_COLOR,
+    fig.update_yaxes(automargin=True, gridcolor=GRID_COLOR, zerolinecolor=GRID_COLOR, linecolor=GRID_COLOR,
                      tickfont=dict(color=MUTED_COLOR))
     return fig
 
